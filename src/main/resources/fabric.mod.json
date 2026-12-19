@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "f1shiyy_styles",
+  "version": "${version}",
+  "name": "f1shiyy styles",
+  "description": "Menü mit allen installierten Texture Packs. Pro Item wählen, aus welchem Pack die Textur kommt, und daraus ein eigenes Fusion-Pack erzeugen.",
+  "authors": ["f1shiyy"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["de.f1shiyy.styles.F1shiyyStylesClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
